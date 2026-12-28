@@ -1,6 +1,6 @@
 # Clinical trials starting in 2027 that are not in ClinicalTrials.gov yet
 
-**150 companies say in a press release that they will start a drug trial in 2027: 204 trials, and 190 of them are not in ClinicalTrials.gov yet.** We read the releases of November and December 2026 one by one. Each entry rests on the company's own sentence.
+**149 companies say in a press release that they will start a drug trial in 2027: 203 trials, and 189 of them are not in ClinicalTrials.gov yet.** We read the releases of November and December 2026 one by one. Each entry rests on the company's own sentence.
 
 Below are the 41 of the first quarter that are not in the registry.
 
@@ -10,7 +10,7 @@ Below are the 41 of the first quarter that are not in the registry.
 - [How to hear of a trial before it starts](https://newscience.ac/blog/how-to-find-clinical-trials-before-they-start): of the company drug trials registered in 2025, 37% had already begun on the day the registry first showed them
 - [CSV](clinical-trials-starting-2027.csv) of the table, with each company's sentence
 
-As of December 27, 2026. A plan can move, and companies that said nothing in those two months are not here.
+As of December 28, 2026. A plan can move, and companies that said nothing in those two months are not here.
 
 ## Starting in the first quarter of 2027
 
@@ -72,9 +72,9 @@ Trials announced and not in the registry. A trial can count in two fields.
 - [Skin](https://newscience.ac/clinical-trial-leads/skin): 15
 - [Inherited diseases](https://newscience.ac/clinical-trial-leads/inherited-diseases): 15
 - [Lungs](https://newscience.ac/clinical-trial-leads/lungs): 11
-- [Heart and blood vessels](https://newscience.ac/clinical-trial-leads/heart-and-blood-vessels): 6
 - [Infections and vaccines](https://newscience.ac/clinical-trial-leads/infections-and-vaccines): 6
 - [Bones, joints and muscles](https://newscience.ac/clinical-trial-leads/bones-joints-muscles): 6
+- [Heart and blood vessels](https://newscience.ac/clinical-trial-leads/heart-and-blood-vessels): 5
 - [Kidneys and bladder](https://newscience.ac/clinical-trial-leads/kidneys-and-bladder): 5
 - [Eyes](https://newscience.ac/clinical-trial-leads/eyes): 3
 - [Women's and men's health](https://newscience.ac/clinical-trial-leads/womens-and-mens-health): 3
