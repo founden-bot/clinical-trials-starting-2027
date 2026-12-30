@@ -1,6 +1,6 @@
 # Clinical trials starting in 2027 that are not in ClinicalTrials.gov yet
 
-**149 companies say in a press release that they will start a drug trial in 2027: 203 trials, and 189 of them are not in ClinicalTrials.gov yet.** We read the releases of November and December 2026 one by one. Each entry rests on the company's own sentence.
+**150 companies say in a press release that they will start a drug trial in 2027: 203 trials, and 188 of them are not in ClinicalTrials.gov yet.** We read the releases of November and December 2026 one by one. Each entry rests on the company's own sentence.
 
 Below are the 41 of the first quarter that are not in the registry.
 
@@ -10,7 +10,7 @@ Below are the 41 of the first quarter that are not in the registry.
 - [How to hear of a trial before it starts](https://newscience.ac/blog/how-to-find-clinical-trials-before-they-start): of the company drug trials registered in 2025, 37% had already begun on the day the registry first showed them
 - [CSV](clinical-trials-starting-2027.csv) of the table, with each company's sentence
 
-As of December 28, 2026. A plan can move, and companies that said nothing in those two months are not here.
+As of December 30, 2026. A plan can move, and companies that said nothing in those two months are not here.
 
 ## Starting in the first quarter of 2027
 
@@ -62,16 +62,16 @@ As of December 28, 2026. A plan can move, and companies that said nothing in tho
 
 Trials announced and not in the registry. A trial can count in two fields.
 
-- [Cancer](https://newscience.ac/clinical-trial-leads/cancer): 53
+- [Cancer](https://newscience.ac/clinical-trial-leads/cancer): 51
 - [Immune system and allergy](https://newscience.ac/clinical-trial-leads/immune-system-and-allergy): 40
-- [Brain and nerves](https://newscience.ac/clinical-trial-leads/brain-and-nerves): 26
+- [Brain and nerves](https://newscience.ac/clinical-trial-leads/brain-and-nerves): 27
 - [Stomach, bowel and liver](https://newscience.ac/clinical-trial-leads/stomach-bowel-liver): 20
 - [Mental health](https://newscience.ac/clinical-trial-leads/mental-health): 19
 - [Blood diseases](https://newscience.ac/clinical-trial-leads/blood-diseases): 15
 - [Diabetes, obesity and hormones](https://newscience.ac/clinical-trial-leads/diabetes-obesity-hormones): 15
 - [Skin](https://newscience.ac/clinical-trial-leads/skin): 15
 - [Inherited diseases](https://newscience.ac/clinical-trial-leads/inherited-diseases): 15
-- [Lungs](https://newscience.ac/clinical-trial-leads/lungs): 11
+- [Lungs](https://newscience.ac/clinical-trial-leads/lungs): 10
 - [Infections and vaccines](https://newscience.ac/clinical-trial-leads/infections-and-vaccines): 6
 - [Bones, joints and muscles](https://newscience.ac/clinical-trial-leads/bones-joints-muscles): 6
 - [Heart and blood vessels](https://newscience.ac/clinical-trial-leads/heart-and-blood-vessels): 5
